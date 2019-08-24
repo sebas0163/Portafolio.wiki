@@ -25,3 +25,16 @@ Características de este paradigma:
 * Sobrecarga: dentro de una misma clase se crean métodos con nombre iguales, pero que difieren en parámetros.
 * Modularidad: agrupamiento de clases o abstracciones.
 ***
+# Diagramas de clases
+* Análisis: es entender el problema e investigarlo.
+* Diseñar: modelar la solución del problema.
+* UML: lenguaje de modelación de objetos. Se utiliza en todo el ciclo de vida del software.
+### ¿Por qué modelamos software?
+* Comunicar: comunicar la estructura y el comportamiento deseado que se quiera construir.
+* Visualizar y controlar: dar seguimiento a la arquitectura.
+* Entender: es entender el por qué se ejecuta y a lo que se le va a dar solución.
+* Gestionar riesgos: es tomar las medidas necesarias ante posibles situaciones que pueden salir mal (se pueden delegar o aceptar).
+***
+# UML
+* Diagramas de clases: vista estática, describe la solución a un problema, incluye todas las operaciones que se implementan sobre los datos.
+* Modelo de Dominio: no se definen las clases, incluyo objetos que forman parte del problema y no de la solución.
