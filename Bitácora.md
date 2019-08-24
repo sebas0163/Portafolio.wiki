@@ -1,1 +1,60 @@
-##Clase 1 24/07/19
+## Semana 1
+### Clase 1 24/07/19
+Introducción al curso.
+Actividad de presentación.
+Revisión del programa del curso.
+
+### Clase 2 26/07/19
+Introducción a Programación Orientada a Objetos.
+Especificación de paradigmas.
+Definición de conceptos básicos de POO (quedan algunos pendientes)
+***
+
+## Semana 2
+### Clase 1 31/07/19
+Se retoman los conceptos pendientes de la clase anterior.
+Se explica con más detalle los conceptos.
+
+### Clase 2 02/08/19
+No se impartieron lecciones por feriado.
+***
+## Semana 3
+### Clase 1 07/08/19
+Se desarrolla una actividad con legos, para reforzar los conceptos de POO.
+Se inicia el tema de Especificación y diseño (Diagramas de clases) con preguntas.
+
+### Clase 2 09/08/19
+Se aborda el tema de UML, con la explicación de conceptos básicos.
+Se trata la diferencia entre diagramas de clases y modelo de dominio.
+Se analizan los tipos de relaciones de clases y se brindan herramientas para elaborar diagramas de clases.
+***
+## Semana 4
+### Clase 1 14/08/19
+Explicación del tema de diseño orientado a objetos.
+Análisis de la importancia de las buenas practicas en el diseño de objetos.
+Actividad grupal donde se modela un proceso de desarrollo de un programa para un cliente.
+Explicación del verdadero proceso de desarrollo de un programa.
+
+### Clase 2 16/08/19
+Quiz 1: POO conceptos y aplicación.
+Inicio del tema patrones de diseño.
+Actividad del tema: se clasifican los patrones según su categoría.
+Asigna temas de exposiciones.
+***
+## Semana 5
+### Clase 1 21/08/19
+Se presentan las exposiciones de cada grupo.
+Se explican los patrones presentados.
+Se define arquitectura.
+
+### Clase 2 23/08/19
+Quiz 2: UML y patrones de diseño
+Se inicia el tema de estructuras de datos lineales.
+se explica en código cómo definir un arreglo.
+***
+ 
+
+
+
+
+
