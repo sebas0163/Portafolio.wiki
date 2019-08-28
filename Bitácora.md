@@ -55,6 +55,10 @@ se explica en código cómo definir un arreglo.
 ## Semana 6
 ### Clase 1 8/28/2019
 Se realiza el análisis del proyecto.
+se continua con el tema de estructuras de datos(arreglos).
+se trata el tema de matrices y listas enlazadas.
+
+
 
  
 
