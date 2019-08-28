@@ -5,9 +5,9 @@ Paradigma: es una forma de interpretar las teorías o metodologías con respecto
 2.	Es una forma de construir estructuras y elementos de los programas
 3.	Es la forma en la que un lenguaje ve al mundo.
 Tipo de paradigmas:
-•	Funcional: usa funciones, Scheme, F#, Lisp
-•	Orientado a objetos: Java, c++, c#, Smalltalk
-•	Lógico: reglas, prolog
+*	Funcional: usa funciones, Scheme, F#, Lisp
+*	Orientado a objetos: Java, c++, c#, Smalltalk
+*	Lógico: reglas, prolog
 ***
 # Paradigma Orientado a Objetos
 Un objeto se describe por sus atributos y comportamiento. Para poder usar este paradigma se debe identificar el objeto, los atributos y sus relaciones.
