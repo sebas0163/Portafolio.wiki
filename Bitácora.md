@@ -52,6 +52,10 @@ Quiz 2: UML y patrones de diseño
 Se inicia el tema de estructuras de datos lineales.
 se explica en código cómo definir un arreglo.
 ***
+## Semana 6
+### Clase 1 8/28/2019
+Se realiza el análisis del proyecto.
+
  
 
 
