@@ -38,3 +38,27 @@ Características de este paradigma:
 # UML
 * Diagramas de clases: vista estática, describe la solución a un problema, incluye todas las operaciones que se implementan sobre los datos.
 * Modelo de Dominio: no se definen las clases, incluyo objetos que forman parte del problema y no de la solución.
+## Relaciones entre clases
+Existen:
+* Asociación ________
+* Dependencia ------>
+*Generalización (Herencia) ____________|>
+* Uso ------> <>
+// falta 
+
+***
+# Patrones de Diseño 
+* Patrón: es una tendencia regular y constante, se puede notar que se repite.
+El patrón de diseño se ajusta al código y a sus problemas. En POO se consideran como una solución general a un problema común, como deberían de comunicarse las clase ante una solución.
+## Categorías
+* Alcance: (hacia qué está orientada) clase u objeto. En las clases se encargan del proceso de creación de objetos y en objetos los modifican ya creados en tiempo real.
+* Propósito: puede ser creacional, estructural o de comportamiento. 
+1. Creacional: funciona para la creación de objetos
+2. Estructural: composición de clases y objetos.
+3. Comportamiento: trabaja con la comunicación de los objetos.
+## Algunos Patrones
+* Singleton: (tipo creacional) limita la instanciación de una clase. Se usa cuando se desea que la clase tenga un unico punto de acceso. si la instancia ya existe, la devuelve y sino la crea.
+* Abstract Factory:  (tipo creacional) es una interfaz para la creación de familias de objetos relacionados o dependientes de la creación de clases concretas. Se utiliza cuando un sistema usa varias familias de productos que se relacionan.
+Ejemplo: la orden de crear un botón, se puede crear en windows o en linux.
+* Façade: (tipo estructural) es la unificación de interfaces en un sistema complejo. Simplifica la interacción entre los sistemas. Se aplica cuando hay mucha dependencia y se busca desacoplar las clases.
+> aco
