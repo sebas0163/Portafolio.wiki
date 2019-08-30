@@ -44,8 +44,27 @@ Existen:
 * Dependencia ------>
 *Generalización (Herencia) ____________|>
 * Uso ------> <>
-// falta 
-
+## Asociación
+* Relación Binaria: relación entre dos clases distintas.
+* Asociación Reflexiva: relación con la misma clase.
+* Agregación: relación débil, en donde si el contenedor deja de existir, lo contenido todavía existe.
+* Composición: relación fuerte, en donde si el contenedor deja de existir, lo contenido también.
+> Herramientas para generar diagramas de clase son: Microsoft Visio, Lucio Chart, IBM Racional software, DIA.
+***
+# Diseño Orientado a Objetos
+Para elaborar un buen diseño, debe de ser eficaz, eficiente y seguir buenas prácticas. Se puede decir que un proyecto se inicia en la fase de análisis.
+Pasos para desarrollar un proyecto:
+### Modelado Conceptual
+* Se desarrolla un diagrama de alto nivel.
+### Fase de Análisis 
+Investigación del detalle de la primera fase
+* Historias de Usuario: ¿Quién necesita? ¿Qué necesita? ¿para qué necesita?
+* Prototipo: modelo muy básico de como se ve el producto.
+### Fase de Diseño
+Se desarrolla con la información recolectada.
+* Identificar las Clases: no todas las clases se visualizan desde el comienzo  y deben de tener solo una responsabilidad.
+* Identificar Asociaciones: toda clase debe de estar relacionada.
+* Identificar Atributos y Métodos: descripción de los atributos (sustantivos) y métodos (verbos). 
 ***
 # Patrones de Diseño 
 * Patrón: es una tendencia regular y constante, se puede notar que se repite.
