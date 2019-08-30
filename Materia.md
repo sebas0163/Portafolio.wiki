@@ -61,4 +61,15 @@ El patrón de diseño se ajusta al código y a sus problemas. En POO se consider
 * Abstract Factory:  (tipo creacional) es una interfaz para la creación de familias de objetos relacionados o dependientes de la creación de clases concretas. Se utiliza cuando un sistema usa varias familias de productos que se relacionan.
 Ejemplo: la orden de crear un botón, se puede crear en windows o en linux.
 * Façade: (tipo estructural) es la unificación de interfaces en un sistema complejo. Simplifica la interacción entre los sistemas. Se aplica cuando hay mucha dependencia y se busca desacoplar las clases.
-> aco
+> Acoplar: es bajar la dependencia entre módulos.
+> Cohesión: todas las clases de un modulo son muy dependientes.
+* Adapter: (tipo estructural) convierte una interfaz que es incompatible para una clase, para que sea compatible.
+* Observer: (tipo comportamiento) establece una dependencia uno a muchos, se tiene un observado y si este cambia se le notifica a todos los que observan a este objeto. Su ventaja es que desacopla al observado de los observadores y permite una comunicación masiva. Desventajas es que si el oservado no notifica que hay un cambio, los observadores no se enteran.
+
+## Patrones de Arquitectura
+Una arquitectura es una tecnología que se usa para dar solución a un problema.
+> Primero se define la arquitectura y después el diseño.
+### MVC (Model View Controller)
+* Controlador: recibe las solicitudes de los usuarios a través de las vistas y luego decide que hacer con cada una de ellas.
+* Modelo: es donde se almacenan los datos (base de datos).
+* Vistas: es la interfaz con la que interacciona el usuario.
