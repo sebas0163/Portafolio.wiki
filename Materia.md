@@ -61,7 +61,7 @@ El patrón de diseño se ajusta al código y a sus problemas. En POO se consider
 * Abstract Factory:  (tipo creacional) es una interfaz para la creación de familias de objetos relacionados o dependientes de la creación de clases concretas. Se utiliza cuando un sistema usa varias familias de productos que se relacionan.
 Ejemplo: la orden de crear un botón, se puede crear en windows o en linux.
 * Façade: (tipo estructural) es la unificación de interfaces en un sistema complejo. Simplifica la interacción entre los sistemas. Se aplica cuando hay mucha dependencia y se busca desacoplar las clases.
-> Acoplar: es bajar la dependencia entre módulos. /n
+> Acoplar: es bajar la dependencia entre módulos. /
 > Cohesión: todas las clases de un modulo son muy dependientes.
 * Adapter: (tipo estructural) convierte una interfaz que es incompatible para una clase, para que sea compatible.
 * Observer: (tipo comportamiento) establece una dependencia uno a muchos, se tiene un observado y si este cambia se le notifica a todos los que observan a este objeto. Su ventaja es que desacopla al observado de los observadores y permite una comunicación masiva. Desventajas es que si el oservado no notifica que hay un cambio, los observadores no se enteran.
