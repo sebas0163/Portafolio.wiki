@@ -57,6 +57,13 @@ se explica en código cómo definir un arreglo.
 Se realiza el análisis del proyecto.
 se continua con el tema de estructuras de datos(arreglos).
 se trata el tema de matrices y listas enlazadas.
+### Clase 2 30/08/19
+Se aplica el quiz numero 3: patrones de diseño.
+Continuación del tema de listas enlazadas, metodos eliminar, buscar...
+inicio del tema listas doblemente enlazadas.
+***
+### Clase 1 04/09/19
+
 
 
 
