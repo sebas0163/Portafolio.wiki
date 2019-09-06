@@ -102,8 +102,61 @@ Una arquitectura es una tecnología que se usa para dar solución a un problema.
 * No se puede llamar al método que aplica la función, sino al método principal que puede acceder al auxiliar.
 * Los ADTs son una interfaz y se crean a partir de datos y sus operaciones se realizan mediante llamadas a métodos. Cuando se crean los ADTs no se deben de poner detalles de su implementación.
 ## Arreglos
-Son estructuras de tamaño limitado 
+Son estructuras de tamaño limitado.
+se pueden acceder de las siguientes formas:
 `int [] a;
  int a[];
  int a[] = new int [10];
  int b [] = {5,4,2,1};`
+
+Los arreglos se acceden por indices a[5] y para modificar a[6] = 3.
+
+### Limitaciones
+*Cambiar el tamaño de un arreglo es caro, el doble de memoria.
+*Mantener un arreglo ordenado es complicado, mueve todo el espacio.
+
+## Matrices 
+Es un arreglo de arreglos, es decir es un arreglo bidimencional. Se representa de modo `int [][] = new int [5] [4]` donde 5 son las filas y 4 las columnas.
+
+## Listas enlazadas
+Estructura lineal, donde cada nodo es un objeto enlazado y no tienen que estar secuencialmente en memoria. Se considera dinámica porque su tamaño puede variar.
+
+Un nodo tiene información de lo que almacena y guarda un espacio para señalar a donde apunta. El nodo final apunta a null.
+
+Código de la clase Nodo
+`public class Nodo {
+    private Object dato;
+    private Nodo next;
+
+    public Nodo(Object dato) {
+        this.dato = dato;
+        this.next = null;
+    }
+}`
+
+Código de la clase lista
+`public class Lista {
+    private Nodo head;
+    private int largo;
+
+    public Lista() {
+        this.head =null;
+        this.largo = 0;
+    }
+}`
+
+Insertar un valor a la lista
+//insertar imagen.
+`public void add(dato){
+        if(head == null){
+            this.head = new Nodo(dato);
+            largo ++;
+        }else{
+            Nodo temp = this.head;
+            while(temp.getNext() != null){
+                temp = temp.getNext();
+            }
+            temp.setNext(new Nodo(dato));
+            largo ++;
+        }
+    }`
