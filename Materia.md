@@ -2,7 +2,7 @@
 # Paradigmas
 Paradigma: es una forma de interpretar las teorías o metodologías con respecto a un tema en específico de índole científico. En el aspecto informático se define como la forma de solución de problemas mediante el desarrollo de software.
 1.	Es un estilo fundamental de programación.
-2.	Es una forma de construir estructuras y elementos de los programas
+2.	Es una forma de construir estructuras y el ementos de los programas
 3.	Es la forma en la que un lenguaje ve al mundo.
 Tipo de paradigmas:
 *	Funcional: usa funciones, Scheme, F#, Lisp
@@ -112,8 +112,8 @@ se pueden acceder de las siguientes formas:
 Los arreglos se acceden por indices a[5] y para modificar a[6] = 3.
 
 ### Limitaciones
-*Cambiar el tamaño de un arreglo es caro, el doble de memoria.
-*Mantener un arreglo ordenado es complicado, mueve todo el espacio.
+* Cambiar el tamaño de un arreglo es caro, el doble de memoria.
+* Mantener un arreglo ordenado es complicado, mueve todo el espacio.
 
 ## Matrices 
 Es un arreglo de arreglos, es decir es un arreglo bidimencional. Se representa de modo `int [][] = new int [5] [4]` donde 5 son las filas y 4 las columnas.
@@ -126,15 +126,15 @@ Un nodo tiene información de lo que almacena y guarda un espacio para señalar 
 Código de la clase Nodo
 `
 
-public class Nodo {
-    private Object dato;
-    private Nodo next;
+    public class Nodo {
+      private Object dato;
+      private Nodo next;
 
-    public Nodo(Object dato) {
-        this.dato = dato;
-        this.next = null;
-    }
-}
+      public Nodo(Object dato) {
+          this.dato = dato;
+          this.next = null;
+      }
+  }
 
 
 `
