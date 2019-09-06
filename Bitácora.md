@@ -63,6 +63,11 @@ Continuación del tema de listas enlazadas, metodos eliminar, buscar...
 inicio del tema listas doblemente enlazadas.
 ***
 ### Clase 1 04/09/19
+Continuación del tema lista doblemente enlazada(insertar,eliminar...)
+Inicio del tema listas doblemente enlazadas.
+se realiza la actividad 1.
+
+### Clase 2 06/09/19
 
 
 
