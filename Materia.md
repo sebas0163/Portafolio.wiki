@@ -124,7 +124,8 @@ Estructura lineal, donde cada nodo es un objeto enlazado y no tienen que estar s
 Un nodo tiene información de lo que almacena y guarda un espacio para señalar a donde apunta. El nodo final apunta a null.
 
 Código de la clase Nodo
-`public class Nodo {
+`
+public class Nodo {
     private Object dato;
     private Nodo next;
 
@@ -132,10 +133,12 @@ Código de la clase Nodo
         this.dato = dato;
         this.next = null;
     }
-}`
+}
+`
 
 Código de la clase lista
-`public class Lista {
+`
+public class Lista {
     private Nodo head;
     private int largo;
 
@@ -143,12 +146,15 @@ Código de la clase lista
         this.head =null;
         this.largo = 0;
     }
-}`
+}
+`
 
 Insertar un valor a la lista
 //insertar imagen.
 
-`public void add(dato){
+`
+ 
+public void add(dato){
         if(head == null){
             this.head = new Nodo(dato);
             largo ++;
@@ -161,4 +167,6 @@ Insertar un valor a la lista
             largo ++;
         }
     }
-}`
+}
+
+`
