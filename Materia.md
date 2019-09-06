@@ -92,3 +92,18 @@ Una arquitectura es una tecnología que se usa para dar solución a un problema.
 * Controlador: recibe las solicitudes de los usuarios a través de las vistas y luego decide que hacer con cada una de ellas.
 * Modelo: es donde se almacenan los datos (base de datos).
 * Vistas: es la interfaz con la que interacciona el usuario.
+***
+# Estructuras de datos lineales
+* ADT: abstract data type (tipo de dato no exacto), es un conjunto de objetos que tiene un conjunto de operaciones.
+## Características 
+* Algunos ejemplos de estos datos son los arboles, grafos, colas, listas.
+* Se implementan en clases, porque ocultan los detalles de la implementación (encapsulamiento).
+* Implementación mediante llamda a objetos.
+* No se puede llamar al método que aplica la función, sino al método principal que puede acceder al auxiliar.
+* Los ADTs son una interfaz y se crean a partir de datos y sus operaciones se realizan mediante llamadas a métodos. Cuando se crean los ADTs no se deben de poner detalles de su implementación.
+## Arreglos
+Son estructuras de tamaño limitado 
+`int [] a;
+ int a[];
+ int a[] = new int [10];
+ int b [] = {5,4,2,1};`
