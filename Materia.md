@@ -147,6 +147,7 @@ Código de la clase lista
 
 Insertar un valor a la lista
 //insertar imagen.
+
 `public void add(dato){
         if(head == null){
             this.head = new Nodo(dato);
