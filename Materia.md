@@ -151,10 +151,7 @@ public class Lista {
 
 Insertar un valor a la lista
 //insertar imagen.
-
-`
- 
-public void add(dato){
+<public void add(T dato){
         if(head == null){
             this.head = new Nodo(dato);
             largo ++;
@@ -166,7 +163,4 @@ public void add(dato){
             temp.setNext(new Nodo(dato));
             largo ++;
         }
-    }
-}
-
-`
+    } >
