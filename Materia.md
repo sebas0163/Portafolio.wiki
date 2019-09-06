@@ -140,7 +140,9 @@ Código de la clase Nodo
 `
 
 Código de la clase lista
+
 `
+
     public class Lista {
         private Nodo head;
         private int largo;
