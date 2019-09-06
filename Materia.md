@@ -125,6 +125,7 @@ Un nodo tiene información de lo que almacena y guarda un espacio para señalar 
 
 Código de la clase Nodo
 `
+
 public class Nodo {
     private Object dato;
     private Nodo next;
@@ -134,6 +135,8 @@ public class Nodo {
         this.next = null;
     }
 }
+
+
 `
 
 Código de la clase lista
