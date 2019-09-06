@@ -134,27 +134,30 @@ Código de la clase Nodo
           this.dato = dato;
           this.next = null;
       }
-  }
+   }
 
 
 `
 
 Código de la clase lista
 `
-public class Lista {
-    private Nodo head;
-    private int largo;
+    public class Lista {
+        private Nodo head;
+        private int largo;
 
-    public Lista() {
-        this.head =null;
-        this.largo = 0;
+        public Lista() {
+            this.head =null;
+            this.largo = 0;
+        }
     }
-}
 `
 
 Insertar un valor a la lista
 //insertar imagen.
-<public void add(T dato){
+
+`
+
+    public void add(T dato){
         if(head == null){
             this.head = new Nodo(dato);
             largo ++;
@@ -166,4 +169,6 @@ Insertar un valor a la lista
             temp.setNext(new Nodo(dato));
             largo ++;
         }
-    } >
+    } 
+
+`
