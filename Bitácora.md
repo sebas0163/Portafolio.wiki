@@ -62,12 +62,18 @@ Se aplica el quiz numero 3: patrones de diseño.
 Continuación del tema de listas enlazadas, metodos eliminar, buscar...
 inicio del tema listas doblemente enlazadas.
 ***
+## Semana 7
 ### Clase 1 04/09/19
 Continuación del tema lista doblemente enlazada(insertar,eliminar...)
 Inicio del tema listas doblemente enlazadas.
 se realiza la actividad 1.
 
 ### Clase 2 06/09/19
+Se realiza el quiz número 4 y se suspenden lecciones.
+***
+## Semana 8
+### Clase 1 11/09/19
+Entrega del quiz 4 y revisión del código de este.
 
 
 
