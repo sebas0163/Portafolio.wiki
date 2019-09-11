@@ -74,6 +74,9 @@ Se realiza el quiz número 4 y se suspenden lecciones.
 ## Semana 8
 ### Clase 1 11/09/19
 Entrega del quiz 4 y revisión del código de este.
+inicio del tema pilas (push,pop,peek).
+Inicio del tema colas (queue,enqueue,dequeue,peek).
+Colas de prioridad.
 
 
 
