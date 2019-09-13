@@ -176,3 +176,23 @@ Insertar un valor a la lista
     } 
 
 `
+## Lista doblemente enlazada
+* Tiene un previus y un next.
+* Permite recorrer la lista en dos sentidos.
+* Aumenta el espacio en memoria (guarda varios datos).
+
+## Lista Circular 
+* No tiene final, ya que este apunta al head.
+* Se usa en aplicaciones que necesita recorrer la lista en un bucle.
+
+## Pilas 
+* Estructura que permite acceder al último elemento en ser agregado y guarda un grupo de elementos.
+* Funciona con LIFO (Last in, last out), se usa en procesadores y compiladores.
+* Las pilas en compiladores se utilizan para el procesamiento de expresiones.
+* Sus tres operaciones básicas son: agregar al tope (push), extraer el último (pop) y consultar el último (peek).
+
+## Queues (Colas)
+* Similar a la pila pero trabaja con FIFO (First in, first out).
+* Se utiliza en sistemas operativos.
+* Sus tres operaciones básicas son: Enqueue (push), Dequeue (Pop) y Peek.
+* Las colas con prioridad su encolar es distinto, ya que los elementos tienen una llave (prioridad).
