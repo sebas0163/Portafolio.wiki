@@ -45,6 +45,7 @@ Existen:
 *Generalización (Herencia) ____________|>
 * Uso ------> <>
 ## Asociación
+![](https://github.com/sebas0163/Portafolio/blob/master/diagrama%20asociaci%C3%B3n%20.png)
 * Relación Binaria: relación entre dos clases distintas.
 * Asociación Reflexiva: relación con la misma clase.
 * Agregación: relación débil, en donde si el contenedor deja de existir, lo contenido todavía existe.
