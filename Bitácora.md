@@ -78,6 +78,11 @@ inicio del tema pilas (push,pop,peek).
 Inicio del tema colas (queue,enqueue,dequeue,peek).
 Colas de prioridad.
 
+### Clase 2 13/09/19
+Introducción al tema de Algoritmos.
+Inicio al tema de Algoritmos de ordenamiento.
+Selection sort.
+
 
 
 
