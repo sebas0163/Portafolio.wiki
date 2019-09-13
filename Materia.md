@@ -50,6 +50,7 @@ Existen:
 * Asociación Reflexiva: relación con la misma clase.
 * Agregación: relación débil, en donde si el contenedor deja de existir, lo contenido todavía existe.
 * Composición: relación fuerte, en donde si el contenedor deja de existir, lo contenido también.
+![](https://github.com/sebas0163/Portafolio/blob/master/diagrama%20comp%20agre.png)
 > Herramientas para generar diagramas de clase son: Microsoft Visio, Lucio Chart, IBM Racional software, DIA.
 ***
 # Diseño Orientado a Objetos
