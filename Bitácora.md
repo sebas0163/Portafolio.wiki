@@ -82,7 +82,14 @@ Colas de prioridad.
 Introducción al tema de Algoritmos.
 Inicio al tema de Algoritmos de ordenamiento.
 Selection sort.
+***
+### Clase 1 18/09/19
+Se inicia el algoritmos de ordenamiento Bubble sort e Insert sort.
+Se desarrolla una actividad para cadfa uno de estos algoritmos.
 
+### Clase 2 20/09/19
+Se inicia la lección con una actividad para el refozamiento de los Algoritmos Bubble sort, insertion sort, selection sort.
+ 
 
 
 
