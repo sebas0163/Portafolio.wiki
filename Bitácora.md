@@ -90,8 +90,11 @@ Se desarrolla una actividad para cadfa uno de estos algoritmos.
 ### Clase 2 20/09/19
 Se inicia la lección con una actividad para el refozamiento de los Algoritmos Bubble sort, insertion sort, selection sort.
  
-
-
+***
+### Clase 1 25/09/19
+Continuación de algoritmos de ordenamiento.
+Explicación del algoritmo Radix Sort.
+Explicación del Quick Sort.
 
  
 
