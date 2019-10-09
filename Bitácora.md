@@ -83,6 +83,7 @@ Introducción al tema de Algoritmos.
 Inicio al tema de Algoritmos de ordenamiento.
 Selection sort.
 ***
+## Semana 9
 ### Clase 1 18/09/19
 Se inicia el algoritmos de ordenamiento Bubble sort e Insert sort.
 Se desarrolla una actividad para cadfa uno de estos algoritmos.
@@ -91,10 +92,27 @@ Se desarrolla una actividad para cadfa uno de estos algoritmos.
 Se inicia la lección con una actividad para el refozamiento de los Algoritmos Bubble sort, insertion sort, selection sort.
  
 ***
+## Semana 10
 ### Clase 1 25/09/19
 Continuación de algoritmos de ordenamiento.
 Explicación del algoritmo Radix Sort.
 Explicación del Quick Sort.
+
+
+***
+## Semana 11
+### Clase 1 02/10/19
+Se inicia la lección con una actividad recreativa.
+Se inicia el tema de estructuras de datos gerarquicas.
+Se toma el tema de árboles y arboles binarios de busqueda.
+
+### Clase 2 04/10/19
+Se realiza el quiz número 6
+Se realiza actividad número 2
+***
+## Semana 12
+### Clase 1 09/10/19
+
 
  
 
