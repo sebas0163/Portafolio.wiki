@@ -98,6 +98,9 @@ Continuación de algoritmos de ordenamiento.
 Explicación del algoritmo Radix Sort.
 Explicación del Quick Sort.
 
+### Clase 2 27/09/19
+Se inicia tema algoritmos de busqueda.
+Busqueda binaria, por interpoblación y hash.
 
 ***
 ## Semana 11
@@ -112,6 +115,11 @@ Se realiza actividad número 2
 ***
 ## Semana 12
 ### Clase 1 09/10/19
+se retoma el tema de árbol binario de busqueda.
+Método delete
+Actividad para despertarse
+se inicia tema de arboles AVL
+Queda pendiente la investigación de las rotaciones
 
 
  
