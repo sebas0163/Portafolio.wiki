@@ -120,6 +120,13 @@ Método delete
 Actividad para despertarse
 se inicia tema de arboles AVL
 Queda pendiente la investigación de las rotaciones
+### Clase 2 11/10/19
+Continuación de árboles AVL.
+Inicio de árboles splay.
+***
+
+## Semana 13
+### Clase 1 16/10/19
 
 
  
