@@ -128,7 +128,9 @@ Inicio de árboles splay.
 ## Semana 13
 ### Clase 1 16/10/19
 Arboles Heap 
-Se incia árboles n-arios.
+Árboles n-arios.
+Inicio de arboles B.
+Actividad 3
  
 
 
