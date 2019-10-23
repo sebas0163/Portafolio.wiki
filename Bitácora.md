@@ -131,8 +131,16 @@ Arboles Heap
 Árboles n-arios.
 Inicio de arboles B.
 Actividad 3
- 
+### Clase 2 18/10/19
 
+Continuación de árboles B
+inserción en árboles B
+Tipos de árboles B
+Actividad para explicar la eliminación de árboles B
+***
+## Semana 14
+### Clase 1 23/10/19
+Quiz 8
 
 
 
