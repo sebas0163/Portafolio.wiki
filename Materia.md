@@ -196,3 +196,16 @@ Insertar un valor a la lista
 * Se utiliza en sistemas operativos.
 * Sus tres operaciones básicas son: Enqueue (push), Dequeue (Pop) y Peek.
 * Las colas con prioridad su encolar es distinto, ya que los elementos tienen una llave (prioridad).
+***
+# Algoritmos 
+Es un conjunto de instrucciones precisas y finitas que al ejecutarse dan solución a un problema. No es ambiguo y es efectivo.
+
+Factores que afectan al algoritmo:
+* Lenguaje
+// pedir a Erick
+
+El algoritmo se evalúa en tiempo y espacio. Existen dos modelos, el empirico (Simulacional y analítico) y el beachmark (compara en el mismo ambiente).
+
+* Simulacional: se maneja como casos de prueba y se tabulan. (Es imposible un caso de prueba para cada flujo)
+* Analítico: modela tiempo y espacio, tomando en consideración todo los escenarios (Modela matemático).
+General 
