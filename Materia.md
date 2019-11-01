@@ -279,4 +279,13 @@ Facilita la búsqueda, generalmente en arboles B. Se utiliza en algoritmos de co
 * Profundidad de un nodo: el largo de una ruta única de la raíz al nodo.
 * Altura de un nodo: la ruta más larga del nodo al nodo hoja que esté más abajo.
 * Nodo visitado: se operó sobre ese nodo.
- 
+
+## Árbol Binario de Búsqueda
+Cada nodo tiene 2 hijos o menos. Se considera árbol binario de búsqueda únicamente si el hijo izquierdo es menor que el padre y el nodo derecho es mayor que el padre. Se dice que el árbol está desbalanceado cuando un nodo hoja está 2 niveles más abajo que el otro. 
+
+Este tipo de árboles se puede manejar con arreglos o con memoria dinámica (Listas).
+
+### Operaciones
+* Contiene: mediante llamadas recursivas verifica si el árbol contiene el dato.
+* Insertar: verifica que el dato no exista en el árbol, si es así, lo inserta en la posición libre de esa ruta.
+* Delete: si es un nodo hoja, solo se remueve. Si es un nodo con 1 hijo, el abuelo toma al hijo y finalmente si es un nodo con 2 hijos, el nodo menor pasa a ser el padre del mayor.
