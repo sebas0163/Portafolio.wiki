@@ -204,8 +204,50 @@ Factores que afectan al algoritmo:
 * Lenguaje
 // pedir a Erick
 
-El algoritmo se evalúa en tiempo y espacio. Existen dos modelos, el empirico (Simulacional y analítico) y el beachmark (compara en el mismo ambiente).
+El algoritmo se evalúa en tiempo y espacio. Existen dos modelos, el empírico (Simulacional y analítico) y el beachmark (compara en el mismo ambiente).
 
 * Simulacional: se maneja como casos de prueba y se tabulan. (Es imposible un caso de prueba para cada flujo)
 * Analítico: modela tiempo y espacio, tomando en consideración todo los escenarios (Modela matemático).
-General 
+Generalmente se evaluan en tiempo (ciclos de reloj).
+* Ciclo de reloj: cuantas instrucciones elementales del algoritmo se ejecutan en un tiempo dado. Como operaciones elementales se toma en cuentan las aritméticas, asignaciones de variables o acceso a a posiciones de corrimiento, (and,or,jump) ----> es un tiempo T.
+
+## Algoritmos de Ordenamiento.
+
+### Selection Sort
+* Se hace un swap al comparar 
+* La complejidad del algoritmo (Big O) es de n^2.
+* Se basa en la operación de comparación.
+
+### Bubble Sort
+* Hace swap hasta mandar el dato utilizado hasta el final.
+* Se puede establecer una condición de parada, en donde no encuentre swaps corte la iteración.
+* Complejidad n^2.
+### Insert Sort
+* Hace swaps inmediatos.
+* Funciona mejor con una parte ya ordenada.
+* Complejidad n^2.
+### Shell Sort
+* Bueno para datos de tamaño medio.
+* Se calcula un N que es la mitad de la lista y se compara el primero con la mitad de la lista y avanza n+1 y pasa la segundo. Sigue así hasta que n es igual al largo de la lista.
+* Va reduciendo la N.
+* Si la N es igual 1, compara como el bubble sort.
+
+### Merge Sort
+* Divide la lista entre 2 hasta que queden todos los elementos individuales.
+* Procede a un sistema de unión por el método gana o pierde.
+* Complejidad nlog^2(n)
+* Es bueno para datos extensos.
+
+### Radix Sort
+* Descompone los elementos en dígitos atómicos.
+* Complejidad de nlog^2(n)
+* Gasta el doble de memoria que el quick sort.
+
+### Quick Sort
+* Es el más usado.
+* Define un pibote y pasa de un lado del pibote al otro.
+* Complejidad nlog^2(n)
+
+## Algoritmos de Búsqueda
+### Búsqueda Binaria
+ 
