@@ -250,4 +250,33 @@ Generalmente se evaluan en tiempo (ciclos de reloj).
 
 ## Algoritmos de Búsqueda
 ### Búsqueda Binaria
+Trabaja sobre una estructura ya ordenada. Se dedica a ir dividiendo la lista hasta encontrar el dato que se busca. Se trabaja con la mitad en la que se encuentra el dato. Complejidad log(n).
+
+### Búsqueda por interpoblación
+Su complejidad es de n. Busca mejorar el cálculo del middle. Es la misma lógica que el anterior, con la diferencia de del calculo de middle = low+((numbre-array[low])*(high - low))/ array[high]-array[low].
+
+### Hash Serch
+Es una función que dentro suyo mapea un conjunto grande de datos en uno más reducido. Es rápido y convierte un llave en un indice. Un indice puede llevar varias llaves (Bucket).
+
+Funciones que permiten buscar los datos:
+* Aritmética modular: se escoge un número primo y lo aplico al módulo, el número primo define la cantidad de buckets.
+* Midsquare Method: toma la llave, la eleva al cuadrado y del resultado toma los dígitos del centro y ese es el bucket.
+* Truncation: solo toma parte de la llave y con la combinación del los dígitos es el bucket.
+* PROBLEMA: colisiones, dos llaves asociadas a un mismo indice. Se debe de usar todos los buckets.
+***
+# Estructuras de Datos Jerárquicas
+Es una estructura fundamental de almacenamiento, combina los arreglos y las listas, para mantener una búsqueda rápida (acceso indexado) y permite agregar y eliminar posiciones. Posee nodos conectados por aristas y cada nodo almacena un dato y una o más referencias.
+
+Tipos
+* Binarios, Heap, AVL,Splay,B,B+,B*, expresión y N-arios.
+## Árbol
+Tiene 1 o más hijos. Solo tiene una ruta. Cada árbol se divide en niveles y posee sub-árboles. Generalmente se utilizan en sistemas de archivos.
+
+Facilita la búsqueda, generalmente en arboles B. Se utiliza en algoritmos de compresión y también en compiladores.
+* Recorrer el árbol: es viajar de un nodo a otro, para decir estos se deben de visitar todos los nodos del árbol.
+* Raíz: solo existe una raíz en el tope.
+* Nodos Hermanos: tienen el mismo padre, un nodo hoja no tiene hijos y el largo es la cantidad de aristas en la ruta.
+* Profundidad de un nodo: el largo de una ruta única de la raíz al nodo.
+* Altura de un nodo: la ruta más larga del nodo al nodo hoja que esté más abajo.
+* Nodo visitado: se operó sobre ese nodo.
  
