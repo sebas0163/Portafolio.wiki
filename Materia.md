@@ -292,3 +292,11 @@ Este tipo de árboles se puede manejar con arreglos o con memoria dinámica (Lis
 ## Arbol AVL
 Su nombre proviene de Adelson, Velskii y Landis. Este es un árbol binario, con la condición que solo puede haber un nivel de diferencia. La profundidad + 1 es la altura; un árbol vacío su altura es 0.
 
+![](https://github.com/sebas0163/Portafolio/blob/master/AVL.png)
+
+Un árbol AVL balanceado perfecto es aquel que tiene todo los nodos hojas en el mismo nivel. El factor de balanceo es la altura del sub-árbol derecho - la del sub-árbol izquierdo. El factor de balanceo se calcula de abajo hacia arriba. Si a la hora de insertar un nodo se incumple que el factor de balanceo es de (-1,0,1), se realiza una rotación. A la hora de insertar, se hace al igual que el árbol binario, solo que se re-calcula la ruta y el factor.
+
+
+* Factores de Balance:
+![](https://s3.amazonaws.com/hr-challenge-images/0/1436854305-b167cc766c-AVL_Tree_Rebalancing.svg.png)
+
