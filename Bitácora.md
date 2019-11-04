@@ -145,13 +145,16 @@ Arboles de expresión.
 
 ### Clase 2 25/10/19
 Comienzo del tema grafos 
+
 Buscar ruta con Dijkstra.
 
 ## Semana 15
 ### Clase 1 30/10/19
 Quiz 9 
 Continuación del tema grafos
+
 Práctica de Dijkstra
+
 Algoritmo de Floyd
 
 ### Clase 2 1/11/19
