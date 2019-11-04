@@ -289,3 +289,6 @@ Este tipo de árboles se puede manejar con arreglos o con memoria dinámica (Lis
 * Contiene: mediante llamadas recursivas verifica si el árbol contiene el dato.
 * Insertar: verifica que el dato no exista en el árbol, si es así, lo inserta en la posición libre de esa ruta.
 * Delete: si es un nodo hoja, solo se remueve. Si es un nodo con 1 hijo, el abuelo toma al hijo y finalmente si es un nodo con 2 hijos, el nodo menor pasa a ser el padre del mayor.
+## Arbol AVL
+Su nombre proviene de Adelson, Velskii y Landis. Este es un árbol binario, con la condición que solo puede haber un nivel de diferencia. La profundidad + 1 es la altura; un árbol vacío su altura es 0.
+
