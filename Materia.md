@@ -340,3 +340,7 @@ Un árbol B está,perfectamente balanceado. Reduce el acceso al disco duro, evit
 * b*: Tiene n hijos, tiene (2m-1)/3 nodos (menos la raíz). La raíz tiene al menos 2 y a lo sumo 2((2m-2)/3)+1 hijos. Un nodo que no es hoja puede tener k hijos.
 
 ## Árbol de Expresión
+Son árboles binarios donde cada expresión es un conjunto de llaves, palabras claves u operadores. Las hojas son operandos y los demás son operadores. Cada sub-árbol es una sub expresión, donde su raíz es el operador. Se utiliza en compiladores y se lee de izquierda a derecha. Si su hijo derecho es operador, abre paréntesis.
+
+### Ejemplo  
+![](http://www.neptalium.com/blog/wp-content/uploads/2010/07/arbol_binario.png)
