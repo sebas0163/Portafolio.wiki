@@ -300,3 +300,43 @@ Un árbol AVL balanceado perfecto es aquel que tiene todo los nodos hojas en el 
 * Factores de Balance:
 ![](https://s3.amazonaws.com/hr-challenge-images/0/1436854305-b167cc766c-AVL_Tree_Rebalancing.svg.png)
 
+## Árbol Splay
+Consiste en la implementación de un árbol binario de búsqueda, es más eficiente ya que toma la ventaja de localidad.
+Se trata de extender el árbol hacia arriba.
+Mueve el nodo con el que se está trabajando hacia la raíz. No tiene balance ni altura.
+
+* Rotación Zig: consiste en la rotación simple del AVL (left-left), solo para nodos que no son raíz.
+* Rotación Zag: consiste en la rotación simple del AVL (right-right), solo para nodos que no son raíz.
+
+## Árbol Heap
+Se implementa con colas de prioridad. Para implementar colas de prioridad, se usa el heap por su rápida inserción (Olog(N)).
+
+Posee las siguientes condiciones:
+* Debe ser completo: está correctamente lleno.
+* Es implementado como array.
+* Satisface la condición del Heap: los nodos llabes, que estén debajo del nodo tiene que ser menor que él.
+
+![](https://github.com/sebas0163/Portafolio/blob/master/heap.png)
+
+El padre se calcula de la forma (k-1)/2 donde k es la posición del nodo. El derecho (K*2)+2 y el izquierdo (k*2)+1. Los máximos y los mínimos van a ser los más prioritarios. No posee find, por solo se tiene que atender la raíz. 
+
+### Operaciones
+* Remover: asigna a la raíz el último nodo y posterior hace swap contra el hijo mayor hasta que se acomode.
+* Insertar: lo inserta en la última posición disponible del árbol y pregunta si el es menor que el padre. y si es así no hace swap.
+
+## Árbol N-ario.
+Posee n hijos y para acceder a estos se va al nodo más a la izquierda y se accede a los hermanos derechos del nodo.
+## Árbol B
+Son árboles que se encuentran en memoria externa o en el disco duro. Se pierde rendimiento, hay un costo relacionado a la latencia. Son de orden m, donde me es la cantidad de ramificaciones que puede tener una página.
+
+Una página es un nodo, y cada página puede tener un máximo de m-1 llaves y un mínimo de m/2 de llaves, excepto la raíz.
+Un árbol B está,perfectamente balanceado. Reduce el acceso al disco duro, evitando que el árbol sea tan profundo.
+### Inserción 
+![](https://sites.google.com/site/tutoriasarboles/_/rsrc/1319047905720/arboles-b-y-b/insercion1.gif)
+
+### Variaciones del Árbol B
+* B+: los elementos se guardan en los nodos hojas, los otros nodos sirven para llegar a estos y todos los nodos hojas poseen una referencia a su hermano derecho.
+
+* b*: Tiene n hijos, tiene (2m-1)/3 nodos (menos la raíz). La raíz tiene al menos 2 y a lo sumo 2((2m-2)/3)+1 hijos. Un nodo que no es hoja puede tener k hijos.
+
+## Árbol de Expresión
