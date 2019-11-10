@@ -369,10 +369,13 @@ En la lista de adyacencia, se tiene un raferencia al vertice con el que se asoci
 * Recorrer: visitar todos los vértices del grafo.
 El recorrido de un grafo se puede usar con los siguientes algoritmos:
 * Breadth First: contiene una cola con los elementos marcados (FIFO). Se establece donde inicia.
+vídeo de ayuda: https://www.youtube.com/watch?v=QRq6p9s8NVg
 * Depth First: utiliza LIFO. Se añade a la pila los nodos adyacentes.
+Vídeo de ayuda : https://www.youtube.com/watch?v=iaBEKo5sM7w
 
 ## Algoritmo de Dijkstra 
 Ruta más corta entre dos vértices (con pesos). Se va seleccionado la mejor solución.
+Ejemplo: https://www.youtube.com/watch?v=fgdCNuGPJnw
 
 ## Algoritmo de Floyd 
 Usa programación dinámica de un vértice a cualquiera. La diagonal siempre es 0
@@ -381,6 +384,8 @@ Se establece una matriz D nxn donde cada D(i,j) es la ruta mínima de un vertice
 
 ## Algoritmo de Warshall
 Es similar a Floyd. Si hya conexión entre vértices se coloca un 1 y si no un 1. Calcula si hay ruta o no.
+
+Ejemplo de floyd y warshall: https://www.youtube.com/watch?v=h-nmexY9gtA
 
 ## Arboles de expansión mínima
 Cualquier ruta (v,w) hay ruta (w,v).. Es un subconjunto del grafo que tiene todos los vértices y tiene el menor valor de expansión mínima de su arista, no tiene ciclos y está conectado.
