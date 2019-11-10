@@ -367,4 +367,29 @@ En la lista de adyacencia, se tiene un raferencia al vertice con el que se asoci
 
 * Visitar un vértice: es realizar una operación en él.
 * Recorrer: visitar todos los vértices del grafo.
-E
+El recorrido de un grafo se puede usar con los siguientes algoritmos:
+* Breadth First: contiene una cola con los elementos marcados (FIFO). Se establece donde inicia.
+* Depth First: utiliza LIFO. Se añade a la pila los nodos adyacentes.
+
+## Algoritmo de Dijkstra 
+Ruta más corta entre dos vértices (con pesos). Se va seleccionado la mejor solución.
+
+## Algoritmo de Floyd 
+Usa programación dinámica de un vértice a cualquiera. La diagonal siempre es 0
+
+Se establece una matriz D nxn donde cada D(i,j) es la ruta mínima de un vertice i a uno j.
+
+## Algoritmo de Warshall
+Es similar a Floyd. Si hya conexión entre vértices se coloca un 1 y si no un 1. Calcula si hay ruta o no.
+
+## Arboles de expansión mínima
+Cualquier ruta (v,w) hay ruta (w,v).. Es un subconjunto del grafo que tiene todos los vértices y tiene el menor valor de expansión mínima de su arista, no tiene ciclos y está conectado.
+
+Si el grafo tiene n vértices, tiene n-1 arista. Existe un ruta para cada par de vértices. Si se agrega una arista, se crea automáticamente un ciclo y si se logra que todos los vértices aparezcan en el árbol, se tiene una grafo conectado.
+
+### Algoritmo de Prim
+El árbol se va armando en distintas etapa, busca que la suma de las aristas sea la menor. El árbol crece de forma sucesiva. Agrega los vértices de menor costo de las opciones.
+
+### Algoritmo de Kruscal
+Ordena las aristas de menor a mayor y las agrega, si al agregarla hace un ciclo las rechaza. Va creando varios árboles.
+Si se une un vértice de un mismo árbol, no se permite.
