@@ -347,3 +347,24 @@ Son árboles binarios donde cada expresión es un conjunto de llaves, palabras c
 
 ***
 # Grafos 
+Un grafo tiene aplicaciones en el campo de química, física, geografía entre otros...
+
+Los grafos están compuestos por vértices y aristas. Se denota de la siguiente manera {V,A}. Existen los grafos dirigidos y no dirigidos. Cada arista se le puede asignar un peso.
+
+Dos nodos adyacentes son nodos que se puede conectar directamente. El grado de un vértice es la cantidad de aristas que este posee, en el caso de un grafo dirigido tiene dos grados, uno de input y otro de output. Una ruta "P" son todos los nodos visitados para ir de un nodo A a un nodo B. Una ruta simple es aquella en donde todos los nodos son diferentes.
+
+* Ciclo: es que se sale de un vértice y se regresa a este, pasando por vértices distintos.
+* DAG: un grafo dirigido que no tiene ciclos.
+* Grafo conectado: tiene al menos una ruta para ir de un vértice a otro, tanto directa como indirectamente.
+* Grafo Fuertemente conectado: es un grafo conectado, que además es dirigido.
+
+Un grafo se puede implementar usando listas de adyacencia o matrices de adyacencia (si el grafo es denso).
+En la matriz de adyacencia se coloca un 1 si hay conexión o un 0 si no lo hay. Como se muestra a continuación.
+
+* En el caso de ser un grafo con pesos se coloca en la matriz el peso.
+
+En la lista de adyacencia, se tiene un raferencia al vertice con el que se asocia, por ejemplo:
+
+* Visitar un vértice: es realizar una operación en él.
+* Recorrer: visitar todos los vértices del grafo.
+E
