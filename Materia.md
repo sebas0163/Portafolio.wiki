@@ -350,6 +350,7 @@ Son árboles binarios donde cada expresión es un conjunto de llaves, palabras c
 Un grafo tiene aplicaciones en el campo de química, física, geografía entre otros...
 
 Los grafos están compuestos por vértices y aristas. Se denota de la siguiente manera {V,A}. Existen los grafos dirigidos y no dirigidos. Cada arista se le puede asignar un peso.
+![](http://decsai.ugr.es/~jfv/ed1/tedi/cdrom/icons/grafo6.gif)
 
 Dos nodos adyacentes son nodos que se puede conectar directamente. El grado de un vértice es la cantidad de aristas que este posee, en el caso de un grafo dirigido tiene dos grados, uno de input y otro de output. Una ruta "P" son todos los nodos visitados para ir de un nodo A a un nodo B. Una ruta simple es aquella en donde todos los nodos son diferentes.
 
