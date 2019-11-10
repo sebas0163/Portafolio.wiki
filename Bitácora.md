@@ -162,7 +162,18 @@ No hubieron lecciones
 
 ## Semana 16 
 ### Clase 1 6/11/19
+Continuación del tema grafos.
 
+Algoritmo de Warshall
+
+Arboles de expansión mínima (Algoritmos de Prim y Kruscal) 
+
+Actividad 4
+
+### Clase 2 8/11/19
+Quiz 10
+
+Actividad de cierre
 
 
 
